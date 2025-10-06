@@ -1,4 +1,4 @@
-package org.internetshop.service.converter;
+package org.internetshop.service.util;
 
 import lombok.RequiredArgsConstructor;
 import org.internetshop.dto.UserRequestDto;
@@ -33,7 +33,7 @@ public class Converter {
                 .build();
     }
 
-    public List<UserResponseDto> fromDto(List<User> users) {
+    public List<UserResponseDto> fromUsers(List<User> users) {
         return users.stream()
                 .map(u -> toDto(u))
                 .toList();

@@ -20,13 +20,17 @@ import java.util.Set;
 @Entity
 @Table(name = "account")
 public class User {
-
     public enum Role {
-        USER, ADMIN, MANAGER
+        ADMIN,
+        USER,
+        MANAGER
     }
 
     public enum Status {
-        NOT_CONFIRMED, CONFIRMED, BANNED, DELETED
+        NOT_CONFIRMED,
+        CONFIRMED,
+        BANNED,
+        DELETE
     }
 
     @Id
@@ -57,7 +61,7 @@ public class User {
 
     private String photoLink;
 
-     @OneToMany(mappedBy = "user", cascade = CascadeType.ALL, orphanRemoval = true)
+    @OneToMany(mappedBy = "user", cascade = CascadeType.ALL, orphanRemoval = true)
     private Set<FileInfo> photos = new HashSet<>();
 
     private LocalDateTime createDate;
