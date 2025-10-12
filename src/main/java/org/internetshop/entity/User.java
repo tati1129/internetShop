@@ -51,11 +51,11 @@ public class User {
     private String hashPassword;
 
 
-    @Column(nullable = false, unique = true)
+    @Column(nullable = false)
     @Enumerated(value = EnumType.STRING)
     private Role role;
 
-    @Column(nullable = false, unique = true)
+    @Column(nullable = false)
     @Enumerated(value = EnumType.STRING)
     private Status status;
 

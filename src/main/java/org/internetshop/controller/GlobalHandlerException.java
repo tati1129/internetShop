@@ -19,7 +19,7 @@ import java.time.format.DateTimeParseException;
 import java.util.Map;
 
 @RestControllerAdvice
-public class GlobalExceptionHandler {
+public class GlobalHandlerException {
 
 
     //когда неправильно передана дата в запросе
